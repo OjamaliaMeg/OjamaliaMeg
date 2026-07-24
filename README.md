@@ -62,12 +62,6 @@ I am continuously building my expertise in:
 
 Feel free to explore my repositories and follow my journey as I continue building projects in Data Analytics, Machine Learning, and Business Intelligence. 
 
-## 📊 GitHub Statistics
-
-![Margaret's GitHub Stats](https://github-readme-stats.vercel.app/api?username=OjamaliaMeg&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=OjamaliaMeg&layout=compact&theme=default)
-
 ---
 
 ⭐ Thank you for visiting my GitHub profile!
