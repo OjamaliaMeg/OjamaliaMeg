@@ -48,15 +48,15 @@ An end-to-end data analytics and machine learning project that analyzes customer
 
 🔗 **Repository:** https://github.com/OjamaliaMeg/IBM-Telco-Customer-Churn-Analysis
 
-## 📚 Currently Learning
+## 🚀 Professional Development
 
-I am continuously building my expertise in:
+I enjoy building practical solutions in:
 
 - Advanced Data Analytics
 - Machine Learning
 - Business Intelligence
-- Python for Data Science
-- Power BI Dashboard Development
+- Predictive Analytics
+- Data Visualization with Power BI
 
 ## 📫 Connect With Me
 
